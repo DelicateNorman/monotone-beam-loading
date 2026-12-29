@@ -1,0 +1,7 @@
+grid values > 9000, second derivative bound 860598005683
+linear interpolation loss <= 821465753766588307/536870912000000 < 2000
+uniform mass 2755189481036 / 1000000000000007
+absolute sum of the first 200 moments [1.42969852187381372189e-11 +/- 6.31e-32]
+tail bound 5425784582792/40233135223388671875 < 1/5000000
+time lower and upper 977/250 7827/2000
+rejected 7 invalid examples
